@@ -13,7 +13,7 @@ Kaggle CSV Data ──→ ETL (Python/Pandas) ──→ Supabase PostgreSQL (Sta
                                                       │
                                               MCP Server (stdio)
                                                       │
-                                              BI Agent (OpenAI GPT-4o)
+                                              BI Agent (Groq Llama 3.3 70B)
                                                       │
                                               Natural Language Q&A
 
@@ -50,7 +50,7 @@ olist-bi-project/
 │   ├── mcp_server.py              # MCP server (schema + query tools)
 │   └── config.json                # MCP configuration
 ├── agent/
-│   ├── bi_agent.py                # BI Agent with OpenAI function calling
+│   ├── bi_agent.py                # BI Agent with Groq/Llama function calling
 │   └── system_prompt.txt          # System instructions for SQL generation
 ├── data/                          # CSV files (not tracked in git)
 └── docs/
@@ -110,7 +110,7 @@ Follow the detailed guide in [docs/SUPERSET_SETUP.md](docs/SUPERSET_SETUP.md).
 
 - **Database**: Supabase (PostgreSQL)
 - **ETL**: Python, Pandas, psycopg2
-- **AI Agent**: OpenAI GPT-4o with function calling
+- **AI Agent**: Groq Llama 3.3 70B with function calling
 - **MCP Server**: Python MCP SDK (stdio transport)
 - **Visualization**: Apache Superset
 - **Dataset**: Olist Brazilian E-Commerce (Kaggle)
