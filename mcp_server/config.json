@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "olist-bi": {
+      "command": "python",
+      "args": ["mcp_server/mcp_server.py"],
+      "env": {
+        "SUPABASE_HOST": "${SUPABASE_HOST}",
+        "SUPABASE_PORT": "${SUPABASE_PORT}",
+        "SUPABASE_DATABASE": "${SUPABASE_DATABASE}",
+        "SUPABASE_USER": "${SUPABASE_USER}",
+        "SUPABASE_PASSWORD": "${SUPABASE_PASSWORD}"
+      }
+    }
+  }
+}
