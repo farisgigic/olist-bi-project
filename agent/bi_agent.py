@@ -109,6 +109,7 @@ def chat(user_question: str, conversation_history: list = None):
             messages=messages,
             tools=TOOLS,
             tool_choice="auto",
+            parallel_tool_calls=False,
         )
 
         msg = response.choices[0].message
